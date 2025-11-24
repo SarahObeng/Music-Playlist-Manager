@@ -18,7 +18,7 @@ class SongClass {
         
         SongClass() : title(""), artist("") {
             ID = nextID++;
-        }   // DEFAULT CONSTRUCTOR ✔
+        }  
     
         SongClass (string t, string a )
             : title(t), artist(a) {
